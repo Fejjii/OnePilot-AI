@@ -1,7 +1,7 @@
 # Interview Cheat Sheet — OnePilot AI
 
 Short spoken answers. Verify against the [README](../../README.md) and this repo if asked for depth.  
-Public demo: [https://one-pilot-ai.vercel.app](https://one-pilot-ai.vercel.app). Runtime model: **`gpt-5-nano`**.
+Public demo: offline for now (its backend is not running). Runtime model: **`gpt-5-nano`**.
 
 Do not claim live Gmail, live Calendar writes, enterprise certification, or a published accuracy SLO.
 
