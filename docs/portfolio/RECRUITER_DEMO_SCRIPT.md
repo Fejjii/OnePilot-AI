@@ -1,6 +1,6 @@
 # Recruiter Demo Script — ~3 minutes
 
-Spoken first-person script for Sofien on the **public demo only**: [https://one-pilot-ai.vercel.app](https://one-pilot-ai.vercel.app)
+Spoken first-person script for Sofien on the **public demo only** (offline for now).
 
 Target: **2:45–3:30**. Pair with [RECORDING_CHECKLIST.md](RECORDING_CHECKLIST.md).  
 Do not claim live Gmail sending, live Google Calendar writes, or a production accuracy score. Public runtime model: **`gpt-5-nano`**.

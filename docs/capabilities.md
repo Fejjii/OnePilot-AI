@@ -2,8 +2,7 @@
 
 Honest matrix of what OnePilot AI can do, what the **public demo** exposes, and what remains mocked or private.
 
-**Live demo:** [https://one-pilot-ai.vercel.app](https://one-pilot-ai.vercel.app)  
-**Backend health:** [https://onepilot-ai-production.up.railway.app/health](https://onepilot-ai-production.up.railway.app/health)
+**Public demo:** offline for now. Run it locally: see the [README](../README.md#run-it-locally).
 
 | Capability | Product status | Public demo behavior | Notes |
 |------------|----------------|----------------------|-------|

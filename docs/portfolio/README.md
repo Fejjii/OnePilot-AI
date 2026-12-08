@@ -16,7 +16,7 @@ Recruiter-facing copy and demo narration for OnePilot AI. Keep claims aligned wi
 | Older 3-minute narration (superseded for recording) | [demo_narration_3min.md](demo_narration_3min.md) |
 | Technical interview talking points | [interview_talking_points.md](interview_talking_points.md) |
 
-**Live demo:** https://one-pilot-ai.vercel.app  
+**Public demo:** offline for now.  
 **Repository:** https://github.com/Fejjii/OnePilot-AI  
 **Guided walkthrough:** [../demo_script.md](../demo_script.md)  
 **Screenshots:** [../screenshots/README.md](../screenshots/README.md)

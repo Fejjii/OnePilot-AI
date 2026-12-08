@@ -67,7 +67,7 @@ If `pnpm` is missing: `npm install -g pnpm@9` (or enable Corepack on Node distri
 ```bash
 unset VIRTUAL_ENV
 python scripts/smoke_test_public_demo.py \
-  --base-url https://onepilot-ai-production.up.railway.app
+  --base-url <your-backend-url>
 ```
 
 Do not modify host environment variables from local sessions unless explicitly asked.

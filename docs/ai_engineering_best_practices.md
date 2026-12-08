@@ -50,14 +50,14 @@ OnePilot AI uses a **3-stage RAG pipeline**:
 
 1. **Ingestion:**
    - Parse document (markdown, text, PDF, DOCX)
-   - Section-aware chunking (~500 tokens per chunk)
+   - Section-aware chunking (800 characters, 100 overlap)
    - Embed each chunk via OpenAI `text-embedding-3-small` (or fallback)
    - Store in Qdrant with metadata (document_id, ordinal, section)
 
 2. **Retrieval:**
    - Embed user query
    - Cosine similarity search in tenant's collection
-   - Filter chunks by similarity threshold (0.7)
+   - Rerank by vector score plus title, keyword, filename, section and document-type signals
    - Rank top K chunks (default: 5)
 
 3. **Synthesis:**
@@ -67,11 +67,10 @@ OnePilot AI uses a **3-stage RAG pipeline**:
    - Validate answer is grounded in context
 
 ### Weak Evidence Guardrail
-If no chunks exceed the similarity threshold, the system **refuses to answer**:
-```python
-if max_similarity < SIMILARITY_THRESHOLD:
-    return "I don't have enough information in the knowledge base to answer that."
-```
+If the reranked evidence is weak, the system **does not call the model** and returns a
+localized "not enough evidence" message. The rule lives in
+`services/confidence.py` (`is_weak_evidence`): no hits, a top rerank score below 0.28,
+or below 0.35 with fewer than 2 hits. See [rag_system.md](rag_system.md#weak-evidence-behavior).
 
 This prevents hallucination and ensures factual grounding.
 

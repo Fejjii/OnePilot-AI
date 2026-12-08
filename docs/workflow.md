@@ -212,7 +212,7 @@ flowchart TD
     CheckQuota -->|Available| ParseFile[Parse Document:<br/>markdown, text,<br/>PDF, DOCX]
     
     ParseFile --> SectionSplit[Split by Sections:<br/>headers, paragraphs]
-    SectionSplit --> ChunkContent[Chunk Content:<br/>~500 tokens per chunk]
+    SectionSplit --> ChunkContent[Chunk Content:<br/>800 chars, 100 overlap]
     
     ChunkContent --> StoreDB[(Store Document<br/>+ Chunks in Postgres)]
     StoreDB --> EmbedChunks[Embed Each Chunk<br/>via Embedding Provider]

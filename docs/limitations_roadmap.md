@@ -61,7 +61,7 @@ Despite the limitations above, the following components are designed and impleme
 - **Provider adapter pattern** — every external dependency can be swapped without code changes
 - **Approval gates** — no autonomous external actions without human approval
 - **Backend + frontend CI suites** — auth, tenancy, RAG, agent workflow, Serper, Gmail, Calendar, approvals, memory (incl. shared-demo isolation), multilingual chat/RAG, security, demo entry, landing, guided workspace, mobile nav (see root `README.md` for the latest verified counts)
-- **Ruff + TypeScript checks** — lint/typecheck enforced in CI
+- **TypeScript checks**: the frontend typecheck runs in CI. Ruff and ESLint are configured (`make lint`) but CI does not run them yet
 
 ---
 

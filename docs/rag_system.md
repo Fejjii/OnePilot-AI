@@ -32,7 +32,7 @@ flowchart TB
     subgraph Internal [Internal RAG]
         QEmbed[Embed Query]
         Search[Vector Search tenant filtered]
-        Confidence[Confidence Check threshold 0.30]
+        Confidence[Weak-evidence check on rerank scores]
         Generate[LLM with Context]
         InternalCite[Internal citations doc title section]
     end
@@ -108,9 +108,12 @@ Call `reset_provider_cache()` in tests to drop the singletons between runs.
 | `POST /demo/seed`                  | Idempotent ingestion of the 19 NovaEdge demo docs.     |
 
 ## Weak-Evidence Behavior
-- Threshold: `0.30` cosine similarity (see `services.rag_service.WEAK_EVIDENCE_THRESHOLD`).
-- When the top score is below the threshold, the answer endpoint returns the configured
-  message (`services.rag_service.WEAK_EVIDENCE_ANSWER`) and a `weak_evidence=True` flag.
+- Rule (`services.confidence.is_weak_evidence`): evidence is weak when there are no hits,
+  when the top **rerank** score is below `0.28`, or when it is below `0.35` with fewer than
+  2 hits. Separately, hits below `0.45` (`MIN_RELEVANCE_THRESHOLD`) do not count as
+  relevant in the confidence score.
+- With weak evidence, the answer endpoint returns a localized message
+  (`services.i18n_messages.RAG_WEAK_EVIDENCE`) and a `weak_evidence=True` flag.
 - The LLM is **not called** in weak-evidence mode. This avoids hallucination cost and
   latency and follows the policy described in
   `backend/src/onepilot/demo_data/novaedge_docs/ai_usage_policy.md`.
@@ -120,7 +123,7 @@ Every search and answer response includes:
 - `weak_evidence: bool` — `True` if retrieval evidence is insufficient.
 - `fallback_used: bool` — `True` if either the embedding or LLM provider was the
   in-process fallback (no third-party API key configured).
-- `confidence: float` (answer only) — currently the top retrieval score.
+- `confidence: float` (answer only): computed by `services.confidence.calculate_confidence` from the reranked hits, and capped when evidence is weak.
 
 ## Logging and Audit
 - `document.uploaded` and `document.deleted` produce `AuditLog` rows with the actor,

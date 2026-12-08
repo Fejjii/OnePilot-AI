@@ -2,7 +2,7 @@
 
 Superseded for recording by [RECRUITER_DEMO_SCRIPT.md](RECRUITER_DEMO_SCRIPT.md) and [RECORDING_CHECKLIST.md](RECORDING_CHECKLIST.md). Kept as a shorter alternate outline.
 
-Use with the live public demo: https://one-pilot-ai.vercel.app  
+Use with the public demo (offline for now) or a local run.  
 Full step list: [../demo_script.md](../demo_script.md)
 
 ---

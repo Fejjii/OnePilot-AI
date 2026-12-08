@@ -17,8 +17,7 @@ The problem: teams juggle scattered docs, inbox drafts, scheduling, and leads ac
 - Guided workspace + mobile layout for real reviewer demos
 
 **Public demo (no account needed)**  
-https://one-pilot-ai.vercel.app  
-Click **Try the demo**. Gmail and Calendar are **simulated** on the public track — the approval flow is real; outbound side effects are not.
+Offline for now. Gmail and Calendar are **simulated** on the public track: the approval flow is real; outbound side effects are not.
 
 **Stack**  
 FastAPI · LangGraph · PostgreSQL · Redis · Qdrant · Next.js · Vercel · Railway
@@ -33,4 +32,4 @@ Happy to walk through architecture, safety trade-offs, or the evaluation harness
 
 Built OnePilot AI: multi-tenant AI workspace with RAG + citations, LangGraph tools, and mandatory human approval before email/calendar actions.
 
-Live demo (no signup; Gmail/Calendar simulated): https://one-pilot-ai.vercel.app
+Public demo: offline for now (Gmail/Calendar are simulated on it).
