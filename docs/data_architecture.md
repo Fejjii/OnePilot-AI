@@ -256,7 +256,7 @@ erDiagram
 - Query is embedded using the same embedding model
 - Cosine similarity search retrieves top K chunks
 - Results are filtered by `organization_id` at the collection level (tenant isolation)
-- Chunks below similarity threshold (0.7) are excluded
+- Hits are reranked; there is no fixed similarity cut-off. Weak evidence is decided on rerank scores (see [rag_system.md](rag_system.md#weak-evidence-behavior))
 
 **Fallback:** If `QDRANT_URL` is not set, an in-memory vector store is used (not persisted across restarts)
 
