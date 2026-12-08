@@ -109,7 +109,7 @@ deployment. Do not enable them on the public Railway/Vercel project. Setup
 ### Vercel (frontend)
 
 1. Import the GitHub repository and set the root directory to `frontend/`.
-2. Copy `frontend/.env.local.example` → set `NEXT_PUBLIC_API_URL` to your deployed backend URL (e.g. `https://onepilot-api.up.railway.app`).
+2. Copy `frontend/.env.local.example` → set `NEXT_PUBLIC_API_URL` to your deployed backend URL (e.g. `https://<your-backend-host>`).
 3. Deploy. `NEXT_PUBLIC_API_URL` is baked in at build time — redeploy after changing it.
 4. Add the Vercel URL to backend `CORS_ORIGINS`.
 

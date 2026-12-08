@@ -5,5 +5,5 @@
 A live public demo runs on Vercel + Railway with one-click **Try the demo** access. On the public track, Gmail and Calendar use mock providers so reviewers can exercise the full approval path without sending real messages or creating real events.
 
 **Stack:** FastAPI, LangGraph, PostgreSQL, Redis, Qdrant, Next.js, TanStack Query  
-**Demo:** https://one-pilot-ai.vercel.app  
+**Demo:** offline for now  
 **Repo:** https://github.com/Fejjii/OnePilot-AI

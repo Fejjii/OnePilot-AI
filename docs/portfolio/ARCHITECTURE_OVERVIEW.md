@@ -5,7 +5,7 @@
 This is not a substitute for the deep implementation document:
 **[docs/architecture.md](../architecture.md)**
 
-**Live public demo:** [https://one-pilot-ai.vercel.app](https://one-pilot-ai.vercel.app)  
+**Public demo:** offline for now.  
 **Also:** [agent workflow](../agent_workflow.md) · [RAG](../rag_system.md) · [capabilities](../capabilities.md)
 
 ---
@@ -157,7 +157,7 @@ See [evaluation.md](../evaluation.md).
 
 | Piece | Public demo |
 |-------|-------------|
-| Frontend | Next.js on Vercel — [one-pilot-ai.vercel.app](https://one-pilot-ai.vercel.app) |
+| Frontend | Next.js on Vercel |
 | API | FastAPI on Railway |
 | Postgres + Redis | Railway |
 | Qdrant | Configured live retrieval for the seeded corpus |

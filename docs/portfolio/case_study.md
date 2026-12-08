@@ -4,8 +4,7 @@
 
 **OnePilot AI** is a portfolio-grade, multi-tenant AI operations platform that helps small businesses answer questions from their own knowledge, run agentic workflows (email, calendar, leads), and keep a human in the loop before anything external executes.
 
-**Live public demo:** https://one-pilot-ai.vercel.app  
-**Backend:** https://onepilot-ai-production.up.railway.app  
+**Public demo:** offline for now.  
 **Source:** https://github.com/Fejjii/OnePilot-AI
 
 ## Problem

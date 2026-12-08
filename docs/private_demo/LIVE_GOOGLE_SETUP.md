@@ -166,7 +166,7 @@ Startup **fails closed** when:
 | Surface | Location | What to set |
 |---------|----------|-------------|
 | Private API | **New** Railway (or equivalent) service/project — **not** the public production service | Backend env table above |
-| Private frontend | **New** Vercel project — **not** `one-pilot-ai.vercel.app` | `NEXT_PUBLIC_API_URL` pointing at the private API |
+| Private frontend | **New** Vercel project, **not** the public demo project | `NEXT_PUBLIC_API_URL` pointing at the private API |
 | Private CORS | Private API env | `CORS_ORIGINS` = the private Vercel URL |
 | Public demo | Existing Railway + Vercel | **Do not change** |
 

@@ -2,7 +2,7 @@
 
 **Duration:** 8–10 minutes (or the timed recruiter cut in [portfolio/RECRUITER_DEMO_SCRIPT.md](portfolio/RECRUITER_DEMO_SCRIPT.md) + [portfolio/RECORDING_CHECKLIST.md](portfolio/RECORDING_CHECKLIST.md))  
 **Audience:** Recruiter, hiring manager, or technical reviewer  
-**Live entry:** https://one-pilot-ai.vercel.app → **Try the demo** (no credentials)
+**Entry:** the public demo is offline for now; use a local run → **Try the demo** (no credentials)
 
 ---
 
@@ -29,7 +29,7 @@ Verify: `http://localhost:3000` and `http://localhost:8000/health`
 
 ### 1 — Try the demo (30 s)
 
-Open https://one-pilot-ai.vercel.app.
+Open the app (local run: http://localhost:3000).
 
 **Show:** Landing hero, safety/HITL messaging, architecture/tech stack, **Try the demo** CTA. No credentials on screen.
 

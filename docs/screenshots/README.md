@@ -27,7 +27,7 @@ Compatibility aliases (older checklist names):
 
 ## Capture rules
 
-1. Use **only** https://one-pilot-ai.vercel.app (public demo).
+1. Use **only** the public demo (offline for now) or a local run with the seeded demo data.
 2. Prefer **Try the demo** entry. Do not show credentials, tokens, DevTools, or env values.
 3. Confirm badges: Gmail/Calendar **Simulated**; Knowledge retrieval **Fallback ready** (not Unavailable).
 4. Approvals titles must be curated NovaEdge copy (Brightline, Northwind, …) — never Faker/lorem.

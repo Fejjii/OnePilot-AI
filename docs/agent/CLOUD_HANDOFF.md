@@ -42,7 +42,7 @@ This Cloud session did not checkout, fast-forward, or push either deployment bra
 - PR #35 — private live-Google v1 track merged to `main` (`PRIVATE_LIVE_GOOGLE_ENABLED`)
 - PR #34 — recruiter demo presentation package merged to `main`
 - PR #33 — recruiter-facing README polish merged to `main`
-- Public demo **READY TO SHARE** at `https://one-pilot-ai.vercel.app` (backend `https://onepilot-ai-production.up.railway.app`)
+- Public demo **READY TO SHARE** (public demo URL; offline since at least 8 Dec 2026)
 - OP-034 deployed and accepted (PR #32 merged)
 - PR #31 — OP-033 final public-demo P1 audit fixes merged to `main`
 - PR #30 — Cloud Agent report bridge merged to `main` (`infra/cloud-agent-report-bridge`)

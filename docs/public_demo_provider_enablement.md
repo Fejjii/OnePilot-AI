@@ -36,8 +36,8 @@ Redeploy the Railway service after saving env vars so provider singletons re-ini
 ## Verify
 
 ```bash
-curl -s https://onepilot-ai-production.up.railway.app/providers
-python scripts/smoke_test_public_demo.py --base-url https://onepilot-ai-production.up.railway.app
+curl -s <your-backend-url>/providers
+python scripts/smoke_test_public_demo.py --base-url <your-backend-url>
 ```
 
 `/providers` should show OpenAI LLM and embeddings `live` (or `fallback` if the key is invalid), Serper `live`, Gmail/Calendar `mock`. Then click **Try the demo** and run the six workspace chips.

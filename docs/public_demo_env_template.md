@@ -102,9 +102,9 @@ Example placeholder URLs (replace with your actual hosts):
 
 | Service | Example placeholder |
 |---------|---------------------|
-| Vercel frontend | `https://onepilot-demo.vercel.app` |
-| Railway backend | `https://onepilot-api.up.railway.app` |
-| Render backend | `https://onepilot-api.onrender.com` |
+| Vercel frontend | `https://<your-frontend>.vercel.app` |
+| Railway backend | `https://<your-backend>.up.railway.app` |
+| Render backend | `https://<your-backend>.onrender.com` |
 
 ---
 

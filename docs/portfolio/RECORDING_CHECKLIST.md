@@ -1,7 +1,7 @@
 # Recording Checklist — Recruiter Demo (~3 minutes)
 
 Operational shot list for [RECRUITER_DEMO_SCRIPT.md](RECRUITER_DEMO_SCRIPT.md).  
-Production URL only: **https://one-pilot-ai.vercel.app**  
+Public demo only (offline for now).  
 Public runtime model: **`gpt-5-nano`**. Gmail and Calendar writes are simulated.
 
 Stay in recruiter-facing views. Do not open raw API payloads, env vars, Settings secrets, or the private live-Google track.
@@ -17,7 +17,7 @@ Stay in recruiter-facing views. Do not open raw API payloads, env vars, Settings
 - [ ] Stable internet. If a chat hangs, stop and restart the session — do not improvise a second product story.
 - [ ] **Approvals:** after `/demo/start`, pending items should be the curated seed plus only what you create in this take. If the inbox looks dirty, start a new demo session and wait a beat.
 - [ ] **Leads:** Sarah Chen / Brightline Analytics is the top promising lead (`qualified`, `high`). If another name wins, stop — the ranking story is broken for this take.
-- [ ] Confirm the URL is `https://one-pilot-ai.vercel.app` (not localhost).
+- [ ] Confirm you are on the public demo, not localhost.
 - [ ] Test the five prompts once off-camera. Keep the on-camera take clean.
 - [ ] No `/docs`, `/health` JSON, Railway, Vercel, Qdrant console, or `.env` visible.
 
@@ -43,7 +43,7 @@ Target total: **~3 minutes**. Minimal navigation: Landing → Workspace (stay th
 
 | | |
 |---|---|
-| **Page** | `https://one-pilot-ai.vercel.app/` |
+| **Page** | Public demo landing page `/` |
 | **Click** | None at first. Hold the hero: headline, “What is real / simulated,” **Try the live demo**. |
 | **Should appear** | Product story. No credentials. Copy that Gmail/Calendar side effects are simulated. |
 | **Say** | Intro (script A): what OnePilot is, why it exists, operations workspace not a chatbot. |
